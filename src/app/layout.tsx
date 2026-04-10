@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { Syne, DM_Sans } from 'next/font/google';
 import { ThemeProvider } from 'next-themes';
-//import Navbar from '@/components/Navbar';
-//import Footer from '@/components/Footer';
+import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
 import './globals.css';
 
 const syne = Syne({
@@ -44,9 +44,9 @@ export default function RootLayout({
           defaultTheme="dark"
           enableSystem={false}
         >
-          {/* <Navbar /> */}
+          <Navbar />
           <main>{children}</main>
-          {/* <Footer /> */}
+          <Footer />
         </ThemeProvider>
       </body>
     </html>
