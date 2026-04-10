@@ -39,7 +39,7 @@ const projects = [
 export default function ProjectsPage() {
   return (
     <div className="max-w-6xl mx-auto px-6 pt-32 pb-24">
-      <p className="font-body text-brand-cyan text-sm font-medium tracking-widest uppercase mb-4">
+      <p className="font-body text-(--cyan-accessible) text-sm font-medium tracking-widest uppercase mb-4">
         Open Source & Side Projects
       </p>
       <h1 className="font-display font-bold text-4xl md:text-5xl text-(--text-primary) mb-4">

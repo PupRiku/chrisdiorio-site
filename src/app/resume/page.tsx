@@ -1,11 +1,11 @@
-import { Download } from "lucide-react";
+import { Download } from 'lucide-react';
 
 export default function ResumePage() {
   return (
     <div className="max-w-4xl mx-auto px-6 pt-36 pb-24">
       <div className="flex items-start justify-between mb-12 flex-wrap gap-4">
         <div>
-          <p className="font-body text-brand-cyan text-sm font-medium tracking-widest uppercase mb-4">
+          <p className="font-body text-(--cyan-accessible) text-sm font-medium tracking-widest uppercase mb-4">
             Resume
           </p>
           <h1 className="font-display font-bold text-4xl md:text-5xl text-(--text-primary)">
@@ -30,7 +30,7 @@ export default function ResumePage() {
       </div>
 
       <p className="font-body text-sm text-(--text-muted) mt-4 text-center">
-        Having trouble viewing?{" "}
+        Having trouble viewing?{' '}
         <a
           href="/chris_diorio_resume.pdf"
           download

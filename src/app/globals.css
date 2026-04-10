@@ -46,6 +46,7 @@
     --text-primary: #0e0c18;
     --text-secondary: #4a4560;
     --text-muted: #8b87a8;
+    --cyan-accessible: #0891b2;
   }
 
   .dark {
@@ -55,6 +56,7 @@
     --text-primary: #f0eef8;
     --text-secondary: #b8b4d4;
     --text-muted: #6b6890;
+    --cyan-accessible: #69e9f5;
   }
 
   body {

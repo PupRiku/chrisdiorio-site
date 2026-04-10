@@ -35,7 +35,7 @@ export default function ContactPage() {
 
   return (
     <div className="max-w-2xl mx-auto px-6 pt-36 pb-24">
-      <p className="font-body text-brand-cyan text-sm font-medium tracking-widest uppercase mb-4">
+      <p className="font-body text-(--cyan-accessible) text-sm font-medium tracking-widest uppercase mb-4">
         Contact
       </p>
       <h1 className="font-display font-bold text-4xl md:text-5xl text-(--text-primary) mb-4">
@@ -48,7 +48,7 @@ export default function ContactPage() {
 
       {status === 'sent' ? (
         <div className="rounded-2xl border border-brand-cyan/30 bg-brand-cyan/5 p-8 text-center">
-          <p className="font-display font-bold text-xl text-brand-cyan mb-2">
+          <p className="font-display font-bold text-xl text-(--cyan-accessible) mb-2">
             Message sent!
           </p>
           <p className="font-body text-(--text-secondary)">

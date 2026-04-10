@@ -24,7 +24,7 @@ export default function ProjectCard({
     },
     'in-development': {
       label: 'In Development',
-      color: 'text-brand-cyan bg-brand-cyan/10 border-brand-cyan/20',
+      color: 'text-(--cyan-accessible) bg-brand-cyan/10 border-brand-cyan/20',
     },
     'pre-release': {
       label: 'Pre-release',
@@ -45,7 +45,7 @@ export default function ProjectCard({
             href={githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-(--text-muted) hover:text-brand-cyan transition-colors text-xs font-medium font-body"
+            className="text-(--text-muted) hover:text-(--cyan-accessible) transition-colors text-xs font-medium font-body"
             aria-label="GitHub"
           >
             GitHub
@@ -55,7 +55,7 @@ export default function ProjectCard({
               href={liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-(--text-muted) hover:text-brand-cyan transition-colors"
+              className="text-(--text-muted) hover:text-(--cyan-accessible) transition-colors"
               aria-label="Live site"
             >
               <ExternalLink size={18} />
@@ -64,7 +64,7 @@ export default function ProjectCard({
         </div>
       </div>
 
-      <h3 className="font-display font-bold text-lg text-(--text-primary) mb-2 group-hover:text-brand-cyan transition-colors">
+      <h3 className="font-display font-bold text-lg text-(--text-primary) mb-2 group-hover:text-(--cyan-accessible) transition-colors">
         {title}
       </h3>
       <p className="font-body text-sm text-(--text-secondary) leading-relaxed mb-4">

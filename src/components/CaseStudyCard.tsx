@@ -45,7 +45,7 @@ export default function CaseStudyCard({
         </p>
         {metric && (
           <div className="mb-6">
-            <span className="font-display font-bold text-3xl text-brand-cyan">
+            <span className="font-display font-bold text-3xl text-(--cyan-accessible)">
               {metric}
             </span>
             {metricLabel && (

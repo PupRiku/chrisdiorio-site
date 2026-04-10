@@ -3,7 +3,7 @@ export default function AuditionCaseStudy() {
     <article className="max-w-4xl mx-auto px-6 pt-36 pb-24">
       {/* ── HEADER ── */}
       <div className="mb-16">
-        <p className="font-body text-brand-cyan text-sm font-medium tracking-widest uppercase mb-4">
+        <p className="font-body text-(--cyan-accessible) text-sm font-medium tracking-widest uppercase mb-4">
           Case Study · UX Design
         </p>
         <h1 className="font-display font-bold text-4xl md:text-6xl text-(--text-primary) mb-6">
@@ -188,7 +188,7 @@ export default function AuditionCaseStudy() {
 
           <div className="my-8 grid md:grid-cols-2 gap-4">
             <div className="p-6 rounded-xl border border-(--border) bg-(--surface)">
-              <p className="font-display font-bold text-sm text-brand-cyan mb-3">
+              <p className="font-display font-bold text-sm text-(--cyan-accessible) mb-3">
                 Actors: Where do you find auditions?
               </p>
               <ol className="font-body text-sm text-(--text-secondary) space-y-1 list-decimal list-inside">
@@ -272,7 +272,7 @@ export default function AuditionCaseStudy() {
               </p>
             </div>
             <div className="p-6 rounded-xl border border-brand-cyan/30 bg-brand-cyan/5">
-              <p className="font-display font-bold text-lg text-brand-cyan mb-2">
+              <p className="font-display font-bold text-lg text-(--cyan-accessible) mb-2">
                 Alyssa — The Stage Manager
               </p>
               <p className="font-body text-sm text-(--text-secondary) leading-relaxed">

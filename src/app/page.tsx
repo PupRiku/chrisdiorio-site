@@ -9,7 +9,7 @@ export default function Home() {
       <section className="min-h-screen flex items-center pt-16">
         <div className="max-w-6xl mx-auto px-6 py-24">
           <div className="max-w-3xl">
-            <p className="font-body text-brand-cyan text-sm font-medium tracking-widest uppercase mb-6 opacity-0 animate-fade-up">
+            <p className="font-body text-(--cyan-accessible) text-sm font-medium tracking-widest uppercase mb-6 opacity-0 animate-fade-up">
               Hey, I&apos;m Chris Diorio
             </p>
             <h1 className="font-display font-extrabold text-5xl md:text-7xl leading-[1.05] text-(--text-primary) mb-8 opacity-0 animate-fade-up animate-delay-100">
@@ -30,7 +30,7 @@ export default function Home() {
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-(--border) text-(--text-primary) font-body font-semibold text-sm hover:border-brand-cyan hover:text-brand-cyan transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-(--border) text-(--text-primary) font-body font-semibold text-sm hover:border-brand-cyan hover:text-(--cyan-accessible) transition-colors"
               >
                 Get in touch
               </Link>
@@ -43,7 +43,7 @@ export default function Home() {
       <section className="max-w-6xl mx-auto px-6 pb-24">
         <div className="flex items-end justify-between mb-12">
           <div>
-            <p className="font-body text-brand-cyan text-sm font-medium tracking-widest uppercase mb-2">
+            <p className="font-body text-(--cyan-accessible) text-sm font-medium tracking-widest uppercase mb-2">
               Selected Work
             </p>
             <h2 className="font-display font-bold text-3xl md:text-4xl text-(--text-primary)">
