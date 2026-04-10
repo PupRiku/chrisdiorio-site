@@ -1,16 +1,36 @@
-"use client";
+'use client';
 
-import { useState } from "react";
-import { Send } from "lucide-react";
+import { useState } from 'react';
+import { Send } from 'lucide-react';
 
 export default function ContactPage() {
-  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>(
+    'idle',
+  );
 
   async function handleSubmit(e: React.SyntheticEvent<HTMLFormElement>) {
     e.preventDefault();
-    setStatus("sending");
-    // TODO: Wire up to Resend or Formspree
-    setTimeout(() => setStatus("sent"), 1000);
+    setStatus('sending');
+
+    const form = e.currentTarget;
+    const data = new FormData(form);
+
+    try {
+      const res = await fetch('https://formspree.io/f/xkopllbo', {
+        method: 'POST',
+        body: data,
+        headers: { Accept: 'application/json' },
+      });
+
+      if (res.ok) {
+        setStatus('sent');
+        form.reset();
+      } else {
+        setStatus('error');
+      }
+    } catch {
+      setStatus('error');
+    }
   }
 
   return (
@@ -26,7 +46,7 @@ export default function ContactPage() {
         connect — I&apos;d love to hear from you.
       </p>
 
-      {status === "sent" ? (
+      {status === 'sent' ? (
         <div className="rounded-2xl border border-brand-cyan/30 bg-brand-cyan/5 p-8 text-center">
           <p className="font-display font-bold text-xl text-brand-cyan mb-2">
             Message sent!
@@ -38,8 +58,18 @@ export default function ContactPage() {
       ) : (
         <form onSubmit={handleSubmit} className="space-y-6">
           {[
-            { id: "name", label: "Name", type: "text", placeholder: "Your name" },
-            { id: "email", label: "Email", type: "email", placeholder: "your@email.com" },
+            {
+              id: 'name',
+              label: 'Name',
+              type: 'text',
+              placeholder: 'Your name',
+            },
+            {
+              id: 'email',
+              label: 'Email',
+              type: 'email',
+              placeholder: 'your@email.com',
+            },
           ].map((field) => (
             <div key={field.id}>
               <label
@@ -50,6 +80,7 @@ export default function ContactPage() {
               </label>
               <input
                 id={field.id}
+                name={field.id}
                 type={field.type}
                 placeholder={field.placeholder}
                 required
@@ -66,19 +97,27 @@ export default function ContactPage() {
             </label>
             <textarea
               id="message"
+              name="message"
               rows={5}
               placeholder="What's on your mind?"
               required
               className="w-full px-4 py-3 rounded-xl border border-(--border) bg-(--surface) text-(--text-primary) font-body text-sm placeholder:text-(--text-muted) focus:outline-none focus:border-brand-orange transition-colors resize-none"
             />
           </div>
+
+          {status === 'error' && (
+            <p className="font-body text-sm text-red-400">
+              Something went wrong. Please try again or email me directly.
+            </p>
+          )}
+
           <button
             type="submit"
-            disabled={status === "sending"}
+            disabled={status === 'sending'}
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-brand-orange text-white font-body font-semibold text-sm hover:bg-brand-orange/90 disabled:opacity-50 transition-colors"
           >
             <Send size={16} />
-            {status === "sending" ? "Sending..." : "Send message"}
+            {status === 'sending' ? 'Sending...' : 'Send message'}
           </button>
         </form>
       )}
