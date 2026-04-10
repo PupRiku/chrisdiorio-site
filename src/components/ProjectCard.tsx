@@ -20,7 +20,7 @@ export default function ProjectCard({
   const statusConfig = {
     live: {
       label: 'Live',
-      color: 'text-green-400 bg-green-400/10 border-green-400/20',
+      color: 'text-green-600 bg-green-600/10 border-green-600/20',
     },
     'in-development': {
       label: 'In Development',
